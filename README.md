@@ -11,15 +11,12 @@ El proyecto aborda desafíos médicos críticos como el desbalance de datos medi
 
 ## 🛠️ Tecnologías Utilizadas
 * **Lenguaje**: Python 3
-* **Entornos**: Google Colab / Jupyter Notebook
-* **Frameworks de ML/DL**: TensorFlow / Keras o PyTorch
-* **Procesamiento de Imágenes**: OpenCV, Albumentations / Pillow
+* **Entornos**: Google Colab 
+* **Frameworks de ML/DL**: PyTorch
 * **Análisis de Datos**: Pandas, NumPy, Matplotlib, Scikit-learn
 
 ## 📦 Estructura del Repositorio
-El proyecto se divide en dos cuadernos principales que deben ejecutarse secuencialmente:
 
-1. **`DATA_AUGMENTATION_SKIN_CANCER.ipynb`**: Cuaderno dedicado al procesamiento de imágenes, normalización, balanceo de clases y aplicación de transformaciones (rotación, zoom, volteo) para robustecer el dataset.
 2. **`Deteccion_skinCancer.ipynb`**: Cuaderno de entrenamiento e inferencia, donde se construye la arquitectura de la red neuronal convolucional (CNN), se evalúan las métricas y se generan las predicciones.
 
 ## 💻 Instalación y Configuración
